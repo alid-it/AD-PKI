@@ -14,6 +14,10 @@ AD-PKI is an open-source platform for operating a private or internal Public Key
 
 This repository is the project's central overview and documentation hub. It contains no application code and serves as the entry point for architecture documentation and the independently maintained component repositories.
 
+## Installation documentation
+
+For Debian 13 system requirements, package installation, CA preparation, and first-time configuration, see the [AD-PKI installation guide](https://adpki.de/docs/en/).
+
 ## Features
 
 - Root and intermediate CA management, including import and chain validation

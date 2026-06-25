@@ -2,6 +2,7 @@
 
 > Open-Source-PKI-Verwaltungsplattform für private und interne Zertifikatsinfrastrukturen.
 
+[![Latest release](https://img.shields.io/github/v/release/alid-it/AD-PKI?label=release&color=blue&sort=semver)](https://github.com/alid-it/AD-PKI/releases/latest)
 [![Vue 3](https://img.shields.io/badge/Vue-3-42b883)](https://vuejs.org/)
 [![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20)](https://laravel.com/)
 [![Go](https://img.shields.io/badge/Go-1.26-00ADD8)](https://go.dev/)
@@ -117,13 +118,13 @@ Go-Dienst für X.509-Signierung, ACME, OCSP, CRL und RFC-3161-Timestamping.
 
 ## Repositories
 
-| Repository | Zweck | Status |
-| :--- | :--- | :--- |
-| [AD-PKI](https://github.com/alid-it/AD-PKI) | Zentraler Überblick und Dokumentation | Aktiv |
-| [AD-PKI-Frontend](https://github.com/alid-it/AD-PKI-Frontend) | Vue-3-Weboberfläche | Aktiv |
-| [AD-PKI-Backend](https://github.com/alid-it/AD-PKI-Backend) | Laravel API und Verwaltungsschicht | Aktiv |
-| [AD-PKI-CA](https://github.com/alid-it/AD-PKI-CA) | Go-basierter Certification-Authority-Dienst | Aktiv |
-| [AD-PKI-Debian-Installer](https://github.com/alid-it/AD-PKI-Debian-Installer) | Debian-basierter Installer für den gesamten Stack | Geplant |
+| Repository | Zweck | Version | Status |
+| :--- | :--- | :--- | :--- |
+| [AD-PKI](https://github.com/alid-it/AD-PKI) | Zentraler Überblick und Dokumentation | [![release](https://img.shields.io/github/v/release/alid-it/AD-PKI?label=&color=blue&sort=semver)](https://github.com/alid-it/AD-PKI/releases/latest) | Aktiv |
+| [AD-PKI-Frontend](https://github.com/alid-it/AD-PKI-Frontend) | Vue-3-Weboberfläche | [![release](https://img.shields.io/github/v/release/alid-it/AD-PKI-Frontend?label=&color=blue&sort=semver)](https://github.com/alid-it/AD-PKI-Frontend/releases/latest) | Aktiv |
+| [AD-PKI-Backend](https://github.com/alid-it/AD-PKI-Backend) | Laravel API und Verwaltungsschicht | [![release](https://img.shields.io/github/v/release/alid-it/AD-PKI-Backend?label=&color=blue&sort=semver)](https://github.com/alid-it/AD-PKI-Backend/releases/latest) | Aktiv |
+| [AD-PKI-CA](https://github.com/alid-it/AD-PKI-CA) | Go-basierter Certification-Authority-Dienst | [![release](https://img.shields.io/github/v/release/alid-it/AD-PKI-CA?label=&color=blue&sort=semver)](https://github.com/alid-it/AD-PKI-CA/releases/latest) | Aktiv |
+| [AD-PKI-Debian-Installer](https://github.com/alid-it/AD-PKI-Debian-Installer) | Debian-basierter Installer für den gesamten Stack | [![tag](https://img.shields.io/github/v/tag/alid-it/AD-PKI-Debian-Installer?label=&color=blue&sort=semver)](https://github.com/alid-it/AD-PKI-Debian-Installer/tags) | Aktiv |
 
 ## Sicherheit
 
@@ -140,7 +141,7 @@ Melden Sie sicherheitsrelevante Erkenntnisse verantwortungsvoll den Maintainern 
 
 ## Projektstatus
 
-AD-PKI **v1.0.0** ist als erstes öffentliches Release verfügbar.
+AD-PKI ist öffentlich veröffentlicht. Die aktuelle Version ist [![Latest release](https://img.shields.io/github/v/release/alid-it/AD-PKI?label=release&color=blue&sort=semver)](https://github.com/alid-it/AD-PKI/releases/latest).
 
 Die zentralen PKI-Komponenten sind implementiert, darunter ACME-basierte Zertifikatsausstellung, OCSP-Responder, CRL-Erzeugung und RFC-3161-Timestamping. AD-PKI ist für selbst gehostete interne PKI-Umgebungen, Laborumgebungen, Homelabs sowie kleine bis mittlere Infrastruktur-Setups vorgesehen.
 

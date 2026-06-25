@@ -140,13 +140,22 @@ Report security-relevant findings responsibly to the maintainers rather than thr
 
 ## Project status
 
-AD-PKI is in **early development and pre-release**. APIs, configuration, and behavior may still change.
+AD-PKI **v1.0.0** is available as the first public release.
+
+The core PKI components are implemented, including ACME certificate issuance, OCSP responder, CRL generation, and RFC 3161 timestamping. AD-PKI is intended for self-hosted internal PKI deployments, lab environments, homelabs, and small-to-medium infrastructure setups.
+
+Before production use, review the deployment model, key storage, backup strategy, access controls, and certificate lifecycle processes carefully.
 
 | Initiative | Status |
 | :--- | :--- |
-| Debian installer for simplified deployment | Planned |
-| Expanded automated test coverage across all components | Planned |
-| Public release preparation | In progress |
+| First public release | Available |
+| Core PKI functionality | Available |
+| ACME certificate issuance | Available |
+| OCSP responder | Available |
+| CRL generation | Available |
+| RFC 3161 timestamping | Available |
+| Debian installer for simplified deployment | Available |
+| Production hardening documentation | Planned |
 
 Contributions, issues, and feedback are welcome in the individual component repositories.
 

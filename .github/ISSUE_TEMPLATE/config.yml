@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and general discussions
+    url: https://github.com/alid-it/AD-PKI/discussions
+    about: Ask questions and discuss general AD-PKI topics here.
+
+  - name: Security vulnerability
+    url: https://github.com/alid-it/AD-PKI/security
+    about: Please do not report security vulnerabilities in public issues.

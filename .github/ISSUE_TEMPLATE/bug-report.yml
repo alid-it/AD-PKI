@@ -1,0 +1,112 @@
+name: Bug Report
+description: Report a reproducible problem with an AD-PKI component
+title: "[Bug]: "
+labels:
+  - bug
+  - triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem with AD-PKI.
+
+        Please select the affected component and provide enough information
+        for the issue to be reproduced.
+
+        Do not publish private keys, passwords, tokens, certificates containing
+        sensitive data, or other confidential information.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected component
+      description: Which AD-PKI component is affected?
+      options:
+        - Frontend
+        - Backend
+        - CA Service
+        - Debian Installer
+        - Documentation
+        - General / Multiple components
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: AD-PKI version
+      description: Which version, release, branch or commit are you using?
+      placeholder: "Example: v1.0.0 or commit abc1234"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: installation
+    attributes:
+      label: Installation method
+      options:
+        - Debian Installer
+        - Manual installation
+        - Development environment
+        - Docker
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating system
+      placeholder: "Example: Debian 13 amd64"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Problem description
+      description: Describe what happened and what you expected to happen.
+      placeholder: |
+        What happened?
+        What did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Install...
+        2. Open...
+        3. Configure...
+        4. Observe...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Remove passwords, tokens, private keys and sensitive certificate data.
+      render: shell
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add screenshots or other relevant information.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues for duplicates.
+          required: true
+        - label: I removed passwords, tokens, private keys and other sensitive information.
+          required: true
